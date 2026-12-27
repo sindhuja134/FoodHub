@@ -1,0 +1,210 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Sindhuja",
+      "email": "Sindhuja@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "2",
+      "name": "Kavya",
+      "email": "Kavya@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "3",
+      "name": "Thaneesh",
+      "email": "thaneesh@gmail.com",
+      "password": "123456"
+    },
+    {
+      "name": "Test User",
+      "email": "testuser2026@gmail.com",
+      "password": "Test@12345",
+      "id": "2JbeVcZMlfo"
+    },
+    {
+      "name": "Siri",
+      "email": "Siri@gmail.com",
+      "password": "1234567",
+      "id": "qcvR7AEbB3w"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "RECIPY1",
+      "name": "Hyderabadi Chicken Dum Biryani",
+      "image": "https://images.slurrp.com/prod/recipe_images/transcribe/main%20course/Hyderabadi-Chicken-Biryani.webp",
+      "price": 220,
+      "rating": 4.9,
+      "time": "45 min",
+      "category": "Indian",
+      "description": "Authentic dum biryani prepared with fragrant basmati rice, tender chicken and rich spices."
+    },
+    {
+      "id": "RECIPY2",
+      "name": "Cheese Corn Sandwich",
+      "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=800",
+      "price": 129,
+      "rating": 4.6,
+      "time": "15 min",
+      "category": "Snacks",
+      "description": "Toasted bread filled with melted cheese, sweet corn and fresh vegetables."
+    },
+    {
+      "id": "RECIPY3",
+      "name": "Creamy White Sauce Pasta",
+      "image": "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?w=800",
+      "price": 219,
+      "rating": 4.8,
+      "time": "25 min",
+      "category": "Italian",
+      "description": "Delicious pasta tossed in creamy white sauce with herbs and fresh vegetables."
+    },
+    {
+      "id": "RECIPY4",
+      "name": "Crispy Chicken Burger",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800",
+      "price": 189,
+      "rating": 4.7,
+      "time": "20 min",
+      "category": "Fast Food",
+      "description": "A crispy chicken patty layered with lettuce, cheese and special burger sauce."
+    },
+    {
+      "id": "RECIPY5",
+      "name": "Mexican Veg Tacos",
+      "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=800",
+      "price": 169,
+      "rating": 4.5,
+      "time": "20 min",
+      "category": "Mexican",
+      "description": "Crunchy tacos loaded with seasoned vegetables and fresh salsa."
+    },
+    {
+      "id": "RECIPY6",
+      "name": "Peri Peri French Fries",
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800",
+      "price": 119,
+      "rating": 4.6,
+      "time": "15 min",
+      "category": "Snacks",
+      "description": "Golden crispy fries coated with delicious spicy peri peri seasoning."
+    },
+    {
+      "id": "RECIPY7",
+      "name": "Fresh Garden Salad",
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800",
+      "price": 149,
+      "rating": 4.5,
+      "time": "10 min",
+      "category": "Healthy",
+      "description": "Fresh greens, tomatoes, cucumber and healthy toppings in one bowl."
+    },
+    {
+      "id": "RECIPY8",
+      "name": "Chocolate Pancakes",
+      "image": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=800",
+      "price": 179,
+      "rating": 4.8,
+      "time": "20 min",
+      "category": "Dessert",
+      "description": "Soft fluffy pancakes topped with rich chocolate sauce."
+    },
+    {
+      "id": "RECIPY9",
+      "name": "Strawberry Cheesecake",
+      "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=800",
+      "price": 199,
+      "rating": 4.9,
+      "time": "10 min",
+      "category": "Dessert",
+      "description": "Smooth and creamy cheesecake finished with delicious strawberry topping."
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "REST1",
+      "name": "Spice Avenue",
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800",
+      "famousDish": "Chicken Dum Biryani",
+      "rating": 4.8,
+      "location": "Kukatpally, Hyderabad",
+      "deliveryTime": "30 mins"
+    },
+    {
+      "id": "REST2",
+      "name": "Urban Crust",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800",
+      "famousDish": "Cheese Burst Pizza",
+      "rating": 4.6,
+      "location": "Miyapur, Hyderabad",
+      "deliveryTime": "25 mins"
+    },
+    {
+      "id": "REST3",
+      "name": "Grill Junction",
+      "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800",
+      "famousDish": "Grilled Chicken",
+      "rating": 4.7,
+      "location": "Madhapur, Hyderabad",
+      "deliveryTime": "30 mins"
+    },
+    {
+      "id": "REST4",
+      "name": "Burger Barn",
+      "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800",
+      "famousDish": "Classic Chicken Burger",
+      "rating": 4.5,
+      "location": "KPHB, Hyderabad",
+      "deliveryTime": "20 mins"
+    },
+    {
+      "id": "REST5",
+      "name": "Pasta Palette",
+      "image": "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800",
+      "famousDish": "White Sauce Pasta",
+      "rating": 4.6,
+      "location": "Gachibowli, Hyderabad",
+      "deliveryTime": "25 mins"
+    },
+    {
+      "id": "REST6",
+      "name": "Tandoori Trails",
+      "image": "https://images.unsplash.com/photo-1552566626-52f8b828add9?w=800",
+      "famousDish": "Paneer Tikka",
+      "rating": 4.7,
+      "location": "Ameerpet, Hyderabad",
+      "deliveryTime": "35 mins"
+    },
+    {
+      "id": "REST7",
+      "name": "Sweet Treat Studio",
+      "image": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800",
+      "famousDish": "Chocolate Pancakes",
+      "rating": 4.8,
+      "location": "Jubilee Hills, Hyderabad",
+      "deliveryTime": "20 mins"
+    },
+    {
+      "id": "REST8",
+      "name": "Green Bowl Cafe",
+      "image": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=800",
+      "famousDish": "Fresh Garden Salad",
+      "rating": 4.5,
+      "location": "Hitech City, Hyderabad",
+      "deliveryTime": "25 mins"
+    },
+    {
+      "id": "REST9",
+      "name": "Dessert District",
+      "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800",
+      "famousDish": "Strawberry Cheesecake",
+      "rating": 4.9,
+      "location": "Manikonda, Hyderabad",
+      "deliveryTime": "20 mins"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
