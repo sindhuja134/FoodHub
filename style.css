@@ -38,10 +38,10 @@ body {
 }
 
 .logo img {
-    width: 85px;
-    height: 85px;
-    border-radius: 50%;
-    object-fit: cover;
+    width: 180px;
+    height: 60px;
+    border-radius: 0;
+    object-fit: contain;
     transition: 0.4s;
 }
 

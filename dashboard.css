@@ -103,6 +103,13 @@ body{
     background:#173f32;
 }
 
+
+.logo img {
+    width: 180px;
+    height: 60px;
+    object-fit: contain;
+}
+
 .logout-btn{
     background:#d9534f;
     color:white;
